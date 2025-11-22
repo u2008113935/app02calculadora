@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app02.MainPage"
+             Title="Operaciones basicas">
+
+    <ContentPage.Content>
+
+        <StackLayout Padding="20" Spacing="12" VerticalOptions="Center">
+            <!-- Entrada 1 -->
+            <Label Text="Ingrese el primer número:" FontSize="Medium"/>
+            <Entry x:Name="Numero1Entry" Keyboard="Numeric" Placeholder="Número 1"/>
+
+            <!-- Entrada 2 -->
+            <Label Text="Ingrese el segundo número:" FontSize="Medium"/>
+            <Entry x:Name="Numero2Entry" Keyboard="Numeric" Placeholder="Número 2"/>
+
+            <!-- Botones -->
+            <HorizontalStackLayout Spacing="12" HorizontalOptions="Center">
+                <Button Text="Sumar" Clicked="OnCalcularSumaClicked"/>
+                <Button Text="Restar" Clicked="OnCalcularRestaClicked"/>
+                <Button Text="Multiplicar" Clicked="OnCalcularMultiplicaClicked"/>
+                <Button Text="Dividir" Clicked="OnCalcularDivideClicked"/>
+            </HorizontalStackLayout>
+
+            <!-- Resultado -->
+            <Label x:Name="ResultadoLabel" Text="Resultado: " FontSize="24" TextColor="Blue" HorizontalOptions="Center"/>
+        </StackLayout>
+
+    </ContentPage.Content>
+
+
+</ContentPage>
